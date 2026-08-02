@@ -90,6 +90,7 @@ export function OverviewPage() {
             { to: '/contract', t: 'AI Contract', d: 'Norma oficial para todos los agentes.' },
             { to: '/company/executive-director', t: 'Executive Director', d: 'Cómo piensa y opera el Director Ejecutivo.' },
             { to: '/company/marketplace', t: 'Department Marketplace', d: 'Cómo se instalan, licencionan y evolucionan los departamentos.' },
+            { to: '/company/provisioning-engine', t: 'Provisioning Engine', d: 'El motor que materializa cada orden del Marketplace.' },
             { to: '/landing', t: 'Landing Guidelines', d: 'Manual para construir landings.' },
             { to: '/application', t: 'Application Guidelines', d: 'Manual para construir aplicaciones.' },
             { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
@@ -143,6 +144,7 @@ export function OverviewPage() {
             { to: '/application', t: 'Application Guidelines' },
             { to: '/company/executive-director', t: 'Executive Director' },
             { to: '/company/marketplace', t: 'Department Marketplace' },
+            { to: '/company/provisioning-engine', t: 'Provisioning Engine' },
             { to: '/company/departments/marketing', t: 'Marketing' },
             { to: '/company/departments/sales', t: 'Sales' },
             { to: '/company/departments/customer-success', t: 'Customer Success' },
@@ -264,6 +266,50 @@ export function OverviewPage() {
         </div>
       </section>
 
+      {/* PROVISIONING ENGINE */}
+      <section className="mt-24">
+        <p className="eyebrow">Provisioning Engine</p>
+        <h2 className="display-2 mt-4 max-w-3xl">
+          El motor que materializa cada departamento.
+        </h2>
+        <p className="lead mt-6 max-w-2xl">
+          El Provisioning Engine es el único actor autorizado para desplegar,
+          actualizar o suspender los recursos de un departamento. Trabaja
+          con idempotencia, auditoría y rollback obligatorio. Cloud-agnostic
+          por contrato.
+        </p>
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Qué garantiza</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— Paridad entre cuentas del mismo tier (Golden Image).</li>
+              <li>— Quick Actions visibles el primer día.</li>
+              <li>— Health Checks antes de pasar a Operational.</li>
+              <li>— Rollback probado para cambios MAJOR.</li>
+              <li>— Idempotencia y trazabilidad de orden a evento.</li>
+            </ul>
+          </div>
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Cobertura contractual</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— Flujo completo: Cliente → Marketplace → Engine → Golden Image → Empresa operativa.</li>
+              <li>— 11 estados estrictos del Provisioning Lifecycle.</li>
+              <li>— DB, Storage, Runtime, dominios y SSL/DNS.</li>
+              <li>— Applications, Connectors, AI Providers y MCP.</li>
+              <li>— Auditoría, observabilidad y escalabilidad hasta 1000+.</li>
+            </ul>
+          </div>
+        </div>
+        <div className="mt-6">
+          <Link
+            to="/company/provisioning-engine"
+            className="inline-flex items-center gap-2 rounded-md bg-accent px-5 py-3 text-sm font-semibold text-black hover:opacity-90 transition focus-ring"
+          >
+            Leer el Provisioning Engine Bible →
+          </Link>
+        </div>
+      </section>
+
       {/* SOURCE OF TRUTH */}
       <section className="mt-24">
         <p className="eyebrow">Source of Truth</p>
@@ -328,6 +374,12 @@ export function OverviewPage() {
             className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
           >
             Department Marketplace Bible →
+          </Link>
+          <Link
+            to="/company/provisioning-engine"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Provisioning Engine Bible →
           </Link>
           <Link
             to="/company/departments/marketing"

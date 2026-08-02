@@ -7,6 +7,97 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.8 — Provisioning Engine Bible
+
+Documentación funcional del motor que materializa cada orden del
+Marketplace. Cierra la capa de runtime al definir el contrato que el
+sistema operativo respeta cuando despliega o suspende un departamento.
+
+**Añadido:**
+
+- Página `/company/provisioning-engine` — **Provisioning Engine Bible**,
+  27 secciones contractuales + Resumen ejecutivo:
+  1. Qué es (materializador único de órdenes del Marketplace).
+  2. Qué NO es (no es instalador genérico, no es CI/CD, no es servidor
+     de apps, no decide sin aprobar, no opera sin Change Management).
+  3. Filosofía (compromiso, auditoría, idempotencia, dependencia de
+     aprobación humana, respeto a AI Contract y Bibles, cloud-agnostic).
+  4. **Flujo completo** — Cliente → Marketplace → Provisioning Engine →
+     Golden Image → Empresa operativa.
+  5. **Provisioning Lifecycle** — 11 estados: Requested → Validating →
+     Planning → Provisioning → Configuring → Verifying → Ready →
+     Operational → Updating → Suspended → Destroyed.
+  6. **Organización** — Tenant, Empresa, Owner, IDs (3 IDs por
+     recurso), Auditoría.
+  7. **Dominios** — cliente.deptartify.com, empresa.deptartify.com,
+     portal.empresa.com, ia.empresa.com, agents.empresa.com, SSL,
+     DNS.
+  8. **Golden Image** — selección determinista, versionada por
+     Bible, rollback reproducible.
+  9. **Base de datos** — aislamiento por tenant, RLS, esquema
+     versionado, backups cifrados, PITR, replicación según tier.
+  10. **Storage** — object storage cifrado, versionado, retención
+      coherente con Compliance, metadatos auditables.
+  11. **OpenCloud Runtime** — contenedor-nativo, inmutable,
+      auto-recuperación, observabilidad completa, aislamiento de red.
+  12. **Executive Director** — cliente estricto del motor; nunca lo
+      invoca directamente.
+  13. **Department Installation** — Manager, Employees, Corporate
+      Memory, Quick Actions, KPIs, Licencias.
+  14. **Applications** — Twenty CRM, ERPNext, Plane, OpenProject,
+      Documenso, n8n, Coolify, Mautic, Plausible.
+  15. **Connectors** — declarativos, aislados por tenant, validados y
+      auditados.
+  16. **AI Providers** — agnóstico, API keys del cliente, cifrado,
+      validación, fallback declarado.
+  17. **MCP** — registro, validación previa a admisión, versionado
+      semántico coherente con la Bible.
+  18. **Corporate Memory** — Empresa, Executive, Departments,
+      Managers, Employees.
+  19. **Quick Actions** — ningún chat vacío tras Operational.
+  20. **Health Checks** — DB, Runtime, Managers, Departments,
+      Applications, Connectors, AI, SSL, DNS, Storage.
+  21. **Licencias** — activación, suspensión, reactivación
+      reversible.
+  22. **Actualizaciones** — menores sin downtime, MAJOR con ventana
+      y rollback probado, canary opcional.
+  23. **Rollback** — plan obligatorio, retención de versiones,
+      rollback selectivo por componente.
+  24. **Auditoría** — identificador único de orden, log dedicado
+      separado del log de agentes, exportación cifrada.
+  25. **Observabilidad** — logs estructurados con correlación,
+      métricas por departamento, trazas distribuidas, alertas sin
+      spam.
+  26. **Escalabilidad** — compromisos por escala (1, 10, 100, 1000+).
+  27. **Visión futura** — Compose, Coolify, Kubernetes, VM, bare
+      metal, NAS o Edge; misma Biblia, misma operativa.
+
+- Entrada en `nav.ts` con carga perezosa bajo el grupo Company.
+- Entrada en `sitemap.xml` con prioridad 0.9 (alta — referencia
+  operativa del motor).
+- Nuevo bloque dedicado **Provisioning Engine** en OverviewPage,
+  entre Marketplace y Source of Truth, con CTA principal a la Bible.
+- Acceso rápido desde OverviewPage a
+  `/company/provisioning-engine`.
+- CTA destacado en la sección Source of Truth junto a Executive
+  Director y Marketplace Bible.
+- Destacado nuevo en la grid `Destacados` con copy corto.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00).
+- Familia tipográfica (Inter).
+- Componentes existentes.
+- Identidad visual.
+- Premium Glass.
+- AI Contract.
+- Executive Director Bible (v0.5).
+- Las 15 Department Bibles (v0.6).
+- Marketplace Bible (v0.7).
+- Cualquier ruta o comportamiento del DNA existente.
+
+---
+
 ## 2026-08-02 — v0.7 — Department Marketplace Bible
 
 Documentación funcional del Marketplace interno con el que OpenCloud
