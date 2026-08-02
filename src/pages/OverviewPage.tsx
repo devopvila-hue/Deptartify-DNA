@@ -88,6 +88,7 @@ export function OverviewPage() {
             { to: '/brand/premium-glass', t: 'Premium Glass', d: 'Lenguaje visual. 90/10. Solo en superficies flotantes.' },
             { to: '/design-system/buttons', t: 'Botones', d: 'Estados, jerarquía, foco visible.' },
             { to: '/contract', t: 'AI Contract', d: 'Norma oficial para todos los agentes.' },
+            { to: '/company/executive-director', t: 'Executive Director', d: 'Cómo piensa y opera el Director Ejecutivo.' },
             { to: '/landing', t: 'Landing Guidelines', d: 'Manual para construir landings.' },
             { to: '/application', t: 'Application Guidelines', d: 'Manual para construir aplicaciones.' },
             { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
@@ -124,6 +125,7 @@ export function OverviewPage() {
             { to: '/contract', t: 'AI Contract' },
             { to: '/landing', t: 'Landing Guidelines' },
             { to: '/application', t: 'Application Guidelines' },
+            { to: '/company/executive-director', t: 'Executive Director' },
             { to: '/changelog', t: 'Changelog' },
           ].map((l) => (
             <Link
@@ -189,6 +191,12 @@ export function OverviewPage() {
             className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
           >
             Application Guidelines →
+          </Link>
+          <Link
+            to="/company/executive-director"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Executive Director Bible →
           </Link>
         </div>
       </section>

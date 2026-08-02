@@ -1,6 +1,7 @@
 import { Breadcrumb } from '../components/Breadcrumb';
 import { PageHeader, Section, Callout, BulletList, Table } from '../components/Prose';
 
+
 const COMPONENT_FORBIDDEN = [
   'PrimaryButton',
   'ActionButton',
@@ -238,6 +239,26 @@ Si algo no existe, detente y propón añadirlo primero al DNA.`}</pre>
           lleguen a producción. Cualquier cosa que se publique, se clone o se
           reuse en otro producto Deptartify vuelve al contrato.
         </p>
+      </Section>
+
+      <Section title="Documentación complementaria obligatoria">
+        <p>
+          Este contrato define <strong>cómo debe comportarse un agente</strong>.
+          El <strong>qué hace el Executive Director</strong> está documentado en
+          la Executive Director Bible. Cualquier agente que interactúe con el
+          Director Ejecutivo debe leer ambos documentos antes de actuar.
+        </p>
+        <ul className="mt-4 space-y-2">
+          <li>
+            <a href="/company/executive-director" className="text-accent hover:opacity-80">Executive Director Bible →</a>
+          </li>
+          <li>
+            <a href="/landing" className="text-accent hover:opacity-80">Landing Guidelines →</a>
+          </li>
+          <li>
+            <a href="/application" className="text-accent hover:opacity-80">Application Guidelines →</a>
+          </li>
+        </ul>
       </Section>
     </>
   );
