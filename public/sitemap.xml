@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://docs.deptartify.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://docs.deptartify.com/overview</loc><priority>0.9</priority></url>
   <url><loc>https://docs.deptartify.com/brand</loc><priority>0.9</priority></url>
   <url><loc>https://docs.deptartify.com/brand/logo</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/brand/colors</loc><priority>0.8</priority></url>
@@ -14,6 +15,10 @@
   <url><loc>https://docs.deptartify.com/design-system/cards</loc><priority>0.7</priority></url>
   <url><loc>https://docs.deptartify.com/design-system/navigation</loc><priority>0.7</priority></url>
   <url><loc>https://docs.deptartify.com/design-system/feedback</loc><priority>0.7</priority></url>
+  <url><loc>https://docs.deptartify.com/design-system/components</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/design-system/tokens</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/design-system/layouts</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/design-system/accessibility</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/voice</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/writing</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/product</loc><priority>0.8</priority></url>
