@@ -7,6 +7,48 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.4 — Landing & Application Guidelines
+
+Dos manuales oficiales nuevos que cierran el ciclo de construcción de cualquier
+producto Deptartify. Con estos, cualquier IA puede construir una landing o una
+aplicación completa sin inventar absolutamente nada.
+
+**Añadido:**
+
+- Página `/landing` — **Landing Guidelines**:
+  - Filosofía: una landing vende. No explica. No entretiene.
+  - Anatomía obligatoria de 9 secciones (Hero → Proof → Beneficios → Cómo
+    funciona → Características → Capturas → FAQ → CTA Final → Footer).
+  - Reglas detalladas del Hero, Navbar, CTAs, Secciones (cards, features,
+    testimonials, pricing, FAQ, footer), Motion, Responsive, Glass,
+    Accesibilidad, SEO, Performance.
+  - Checklist final de 9 puntos para considerar terminada una landing.
+
+- Página `/application` — **Application Guidelines**:
+  - Filosofía: la aplicación no impresiona. La aplicación trabaja.
+  - Layout principal (Sidebar, Topbar, Shell, Workspace, Content, Footer).
+  - Cobertura de todas las vistas: Dashboard, Executive Room, Department
+    Pages, Chat, Tables, Forms, Settings, Onboarding, Empty States, Cards
+    (KPI, Department, Executive, Document, Memory, Settings), Timeline,
+    Corporate Memory, Analytics.
+  - Reglas específicas de Tables (glass prohibido), Forms, Settings,
+    Onboarding.
+  - Glass, Motion, Responsive, Accesibilidad, Performance.
+  - Checklist final de 10 puntos para considerar aprobada una aplicación.
+
+- Entradas en `sitemap.xml` para `/landing` y `/application`.
+- Acceso rápido desde la home (OverviewPage) a las dos páginas nuevas.
+- CTA destacado en la sección Source of Truth de la home.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00).
+- Familia tipográfica (Inter).
+- Componentes existentes.
+- Identidad visual.
+
+---
+
 ## 2026-08-02 — v0.3 — Enterprise visual language + AI Contract
 
 Se añade el lenguaje visual definitivo de Deptartify y el contrato normativo
