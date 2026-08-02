@@ -92,6 +92,21 @@ export function OverviewPage() {
             { to: '/landing', t: 'Landing Guidelines', d: 'Manual para construir landings.' },
             { to: '/application', t: 'Application Guidelines', d: 'Manual para construir aplicaciones.' },
             { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
+            { to: '/company/departments/marketing', t: 'Marketing Bible', d: 'Documento funcional del departamento de Marketing.' },
+            { to: '/company/departments/sales', t: 'Sales Bible', d: 'Cómo opera Ventas de extremo a extremo.' },
+            { to: '/company/departments/customer-success', t: 'Customer Success', d: 'Retención, salud de cuenta, expansión.' },
+            { to: '/company/departments/finance', t: 'Finance', d: 'Presupuesto, conciliaciones, reporte ejecutivo.' },
+            { to: '/company/departments/hr', t: 'HR', d: 'Personas, contratos, desarrollo, bajas.' },
+            { to: '/company/departments/legal', t: 'Legal', d: 'Filtro jurídico sobre plantillas y cláusulas.' },
+            { to: '/company/departments/operations', t: 'Operations', d: 'Salud agregada y provisioning de departamentos.' },
+            { to: '/company/departments/it', t: 'IT', d: 'Infraestructura crítica, accesos, SLA del helpdesk.' },
+            { to: '/company/departments/analytics', t: 'Analytics', d: 'Catálogo de métricas e interpretación ejecutiva.' },
+            { to: '/company/departments/product', t: 'Product', d: 'Roadmap priorizado por outcomes.' },
+            { to: '/company/departments/procurement', t: 'Procurement', d: 'Compras al mejor coste total con Compliance y Security.' },
+            { to: '/company/departments/compliance', t: 'Compliance', d: 'Regulación, controles y evidencia.' },
+            { to: '/company/departments/security', t: 'Security', d: 'Protección CIA, gestión del riesgo.' },
+            { to: '/company/departments/data', t: 'Data', d: 'Gobierno del dato: catálogo, linaje, calidad.' },
+            { to: '/company/departments/ai-engineering', t: 'AI Engineering', d: 'Stack de IA evaluado y trazable.' },
           ].map((c) => (
             <Link
               key={c.to}
@@ -126,6 +141,21 @@ export function OverviewPage() {
             { to: '/landing', t: 'Landing Guidelines' },
             { to: '/application', t: 'Application Guidelines' },
             { to: '/company/executive-director', t: 'Executive Director' },
+            { to: '/company/departments/marketing', t: 'Marketing' },
+            { to: '/company/departments/sales', t: 'Sales' },
+            { to: '/company/departments/customer-success', t: 'Customer Success' },
+            { to: '/company/departments/finance', t: 'Finance' },
+            { to: '/company/departments/hr', t: 'HR' },
+            { to: '/company/departments/legal', t: 'Legal' },
+            { to: '/company/departments/operations', t: 'Operations' },
+            { to: '/company/departments/it', t: 'IT' },
+            { to: '/company/departments/analytics', t: 'Analytics' },
+            { to: '/company/departments/product', t: 'Product' },
+            { to: '/company/departments/procurement', t: 'Procurement' },
+            { to: '/company/departments/compliance', t: 'Compliance' },
+            { to: '/company/departments/security', t: 'Security' },
+            { to: '/company/departments/data', t: 'Data' },
+            { to: '/company/departments/ai-engineering', t: 'AI Engineering' },
             { to: '/changelog', t: 'Changelog' },
           ].map((l) => (
             <Link
@@ -136,6 +166,57 @@ export function OverviewPage() {
               {l.t}
             </Link>
           ))}
+        </div>
+      </section>
+
+      {/* DEPARTMENT BIBLES */}
+      <section className="mt-24">
+        <p className="eyebrow">Department Bibles</p>
+        <h2 className="display-2 mt-4 max-w-3xl">
+          Una Bible por departamento. Misma estructura. Mismo contrato.
+        </h2>
+        <p className="lead mt-6 max-w-2xl">
+          Cada Department Bible documenta el comportamiento funcional de su área
+          en 19 secciones: qué es, qué no es, responsabilidades, cómo piensa,
+          proceso de decisión, onboarding, Corporate Memory, Quick Actions,
+          KPIs, conectores, Skills, applications, delegación, escalado,
+          comunicación y checklist operativo. Funcionan con cualquier IA que
+          respete el contrato.
+        </p>
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+          {[
+            { to: '/company/departments/marketing', t: 'Marketing' },
+            { to: '/company/departments/sales', t: 'Sales' },
+            { to: '/company/departments/customer-success', t: 'Customer Success' },
+            { to: '/company/departments/finance', t: 'Finance' },
+            { to: '/company/departments/hr', t: 'HR' },
+            { to: '/company/departments/legal', t: 'Legal' },
+            { to: '/company/departments/operations', t: 'Operations' },
+            { to: '/company/departments/it', t: 'IT' },
+            { to: '/company/departments/analytics', t: 'Analytics' },
+            { to: '/company/departments/product', t: 'Product' },
+            { to: '/company/departments/procurement', t: 'Procurement' },
+            { to: '/company/departments/compliance', t: 'Compliance' },
+            { to: '/company/departments/security', t: 'Security' },
+            { to: '/company/departments/data', t: 'Data' },
+            { to: '/company/departments/ai-engineering', t: 'AI Engineering' },
+          ].map((l) => (
+            <Link
+              key={l.to}
+              to={l.to}
+              className="surface-2 px-5 py-4 text-sm text-fg-3 hover:text-fg hover:bg-surface transition focus-ring"
+            >
+              {l.t} →
+            </Link>
+          ))}
+        </div>
+        <div className="mt-6">
+          <Link
+            to="/company/executive-director"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Volver a Executive Director Bible →
+          </Link>
         </div>
       </section>
 
@@ -197,6 +278,18 @@ export function OverviewPage() {
             className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
           >
             Executive Director Bible →
+          </Link>
+          <Link
+            to="/company/departments/marketing"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Marketing Bible →
+          </Link>
+          <Link
+            to="/company/departments/ai-engineering"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            AI Engineering Bible →
           </Link>
         </div>
       </section>

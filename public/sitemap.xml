@@ -33,4 +33,19 @@
   <url><loc>https://docs.deptartify.com/landing</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/application</loc><priority>0.8</priority></url>
   <url><loc>https://docs.deptartify.com/company/executive-director</loc><priority>0.9</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/marketing</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/sales</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/customer-success</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/finance</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/hr</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/legal</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/operations</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/it</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/analytics</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/product</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/procurement</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/compliance</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/security</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/data</loc><priority>0.8</priority></url>
+  <url><loc>https://docs.deptartify.com/company/departments/ai-engineering</loc><priority>0.8</priority></url>
 </urlset>

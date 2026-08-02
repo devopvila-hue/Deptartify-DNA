@@ -7,6 +7,113 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.6 — Department Bibles
+
+Se documenta la capa operativa de Deptartify. Cada departamento de la empresa
+tiene ahora su propia Bible funcional: misma estructura, mismo contrato,
+independiente del modelo de IA que la consuma.
+
+**Añadido:**
+
+- 15 Department Bibles publicadas bajo el grupo Company, todas con la misma
+  estructura de 19 secciones funcionales (Qué es / Qué NO es / Objetivo /
+  Responsabilidades / Qué puede hacer / Qué nunca hará / Cómo piensa /
+  Proceso de decisión / Department Onboarding / Corporate Memory / Department
+  Quick Actions / KPIs / Connectors compatibles / Skills compatibles /
+  Applications compatibles / Delegación / Escalado / Comunicación / Checklist
+  operativo):
+
+  1. **Marketing** — `/company/departments/marketing` · genera demanda
+     cualificada sobre la posición de marca declarada. ROI por canal,
+     sincronización con Ventas y Customer Success.
+  2. **Sales** — `/company/departments/sales` · convierte demanda en
+     clientes cerrados con forecast honesto. Matriz de descuentos,
+     capacidad operativa confirmada.
+  3. **Customer Success** — `/company/departments/customer-success` · activa
+     y retiene cuentas. Score de salud, QBR, expansión coordinada con
+     Ventas.
+  4. **Finance** — `/company/departments/finance` · salud financiera,
+     presupuesto aprobado por área, conciliaciones, reporte ejecutivo sin
+     errores.
+  5. **HR** — `/company/departments/hr` · ciclo de vida del empleado con
+     cumplimiento legal y privacidad innegociable.
+  6. **Legal** — `/company/departments/legal` · reduce riesgo jurídico con
+     plantillas, matriz de cláusulas y escalado a abogado externo cuando
+     aplica.
+  7. **Operations** — `/company/departments/operations` · salud agregada,
+     provisioning con aprobación explícita, detección de departamentos
+     nuevos.
+  8. **IT** — `/company/departments/it` · infraestructura crítica, Change
+     Management, RBAC, backups probados.
+  9. **Analytics** — `/company/departments/analytics` · catálogo de
+     métricas canónico, dashboards con linaje y lectura ejecutiva.
+  10. **Product** — `/company/departments/product` · priorización por
+      outcomes, roadmap transparente, validación con discovery.
+  11. **Procurement** — `/company/departments/procurement` · compras con
+      Compliance, Security y Finance como filtros obligatorios.
+  12. **Compliance** — `/company/departments/compliance` · mapa
+      regulatorio, catálogo de controles, evidencia y remediación.
+  13. **Security** — `/company/departments/security` · protección CIA,
+      gestión del riesgo, alineación con Compliance.
+  14. **Data** — `/company/departments/data` · gobierno del dato con
+      catálogo, linaje, calidad y acceso por necesidad.
+  15. **AI Engineering** — `/company/departments/ai-engineering` · stack de
+      IA con AI Contract como línea base, evaluación, observabilidad.
+
+- **Department Quick Actions** — funcionalidad oficial documentada en las
+  15 Bibles. Tras completar el onboarding, cada chat NUNCA aparece vacío,
+  siempre muestra entre 4 y 6 acciones ejecutables (no prompts) que pueden
+  lanzar workflows en n8n, utilizar Connectors, mover datos entre
+  Applications o coordinar varios departamentos. Son generadas
+  dinámicamente por el Executive Director a partir de la combinación de
+  onboarding, KPIs, Corporate Memory, documentos, calendario, objetivos,
+  tareas en curso y estado general de la empresa.
+
+- **Department Onboarding** — documentado en las 15 Bibles. Cada
+  departamento NO entra en estado Operativo hasta completar su
+  onboarding. Para cada uno se documenta: información necesaria,
+  herramientas, documentación, objetivos, KPIs e integraciones.
+
+- **Bloque Department Bibles en OverviewPage** — nuevo bloque dedicado
+  con acceso directo a las 15 Bibles, descripción del propósito y CTA de
+  vuelta al Executive Director Bible.
+
+- **Acceso rápido de OverviewPage** — las 15 nuevas entradas se añaden al
+  listado de acceso rápido y a la grid de destacados con copy corto.
+
+- **CTAs en Source of Truth** — entradas a Marketing Bible y AI
+  Engineering Bible como referencia operativa al lado del Executive
+  Director Bible.
+
+- **Entradas en `sitemap.xml`** — 15 nuevas URL con prioridad 0.8
+  (referencia operativa por departamento). Estructura XML válida.
+
+- **Integración en `src/nav.ts`** — las 15 entradas se añaden al grupo
+  Company con carga perezosa y rutas planas independientes, sin alterar
+  la estructura previa ni el comportamiento del Sidebar.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00).
+- Familia tipográfica (Inter).
+- Componentes existentes.
+- Identidad visual.
+- Premium Glass.
+- AI Contract.
+- Cualquier ruta o comportamiento del DNA existente.
+- Executive Director Bible (v0.5) — permanece como referencia y se enlaza
+  explícitamente desde OverviewPage.
+
+---
+
+
+Este changelog documenta la evolución del manual oficial. Lo que está cerrado,
+lo que está abierto, lo que viene.
+
+Formato: `YYYY-MM-DD — Título — Resumen`.
+
+---
+
 ## 2026-08-02 — v0.5 — Executive Director Bible
 
 Comienza la documentación del comportamiento del producto. Este release añade
