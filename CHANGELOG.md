@@ -7,6 +7,48 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.5 — Executive Director Bible
+
+Comienza la documentación del comportamiento del producto. Este release añade
+el documento funcional único sobre cómo piensa y opera el Executive Director
+de Deptartify.
+
+**Añadido:**
+
+- Página `/company/executive-director` — **Executive Director Bible**, 15
+  secciones operativas:
+  1. Qué es y qué NO es.
+  2. Responsabilidades (10 áreas).
+  3. Lo que nunca hará (10 líneas rojas).
+  4. Proceso de decisión (ciclo de 10 pasos).
+  5. Delegación (delega / responde / coordina / escala).
+  6. Corporate Memory (consulta / genera / actualiza / recomienda).
+  7. Marketplace (connectors / skills / applications).
+  8. Provisioning (4 pasos con aprobación humana).
+  9. Department Onboarding (operativo solo tras completar).
+  10. Department Quick Actions (4-6 acciones por departamento, ejemplos
+      para Marketing, Ventas, Finanzas, RRHH, Legal, Operaciones).
+  11. Proactividad (anticipación con base real).
+  12. Comunicación (tono constante, 6 reglas).
+  13. KPIs (7 indicadores agregados).
+  14. Escalado (humano, aprobación, detención).
+  15. Checklist pre-respuesta (8 puntos obligatorios).
+- Entrada en `sitemap.xml` con prioridad 0.9 (alta — es referencia operativa).
+- CTA en la sección Source of Truth de la home.
+- Acceso directo desde el acceso rápido.
+- Enlace explícito desde el AI Implementation Contract como documentación
+  complementaria obligatoria.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00).
+- Familia tipográfica (Inter).
+- Componentes existentes.
+- Identidad visual.
+- Cualquier ruta o comportamiento del DNA.
+
+---
+
 ## 2026-08-02 — v0.4 — Landing & Application Guidelines
 
 Dos manuales oficiales nuevos que cierran el ciclo de construcción de cualquier
