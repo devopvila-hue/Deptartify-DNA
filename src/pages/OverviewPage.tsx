@@ -396,6 +396,92 @@ export function OverviewPage() {
         </div>
       </section>
 
+      {/* CURRENT VISUAL STANDARD */}
+      <section className="mt-24">
+        <p className="eyebrow">Current Visual Standard</p>
+        <h2 className="display-2 mt-4 max-w-3xl">
+          El producto es la fuente de verdad visual.
+        </h2>
+        <p className="lead mt-6 max-w-2xl">
+          A partir del 2 de agosto de 2026, este manual deja de ser estático.
+          Cada mejora validada durante Customer Zero se incorpora al estándar
+          visual tras aprobación del Product Owner. El DNA refleja lo que el
+          producto demuestra, no al revés.
+        </p>
+
+        <div className="mt-10 surface-2 px-6 md:px-8 py-8">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div>
+              <p className="eyebrow">Acento</p>
+              <div className="mt-3 flex items-center gap-3">
+                <span
+                  className="inline-block h-10 w-10 rounded-md border border-line"
+                  style={{ backgroundColor: '#d8ff62' }}
+                  aria-label="Acento #d8ff62"
+                />
+                <div>
+                  <p className="font-mono text-sm">#d8ff62</p>
+                  <p className="text-xs muted">Sustituye a #CCFF00</p>
+                </div>
+              </div>
+              <p className="mt-4 text-sm text-fg-3">
+                Identidad más premium, menos agresiva. El acento se usa con
+                moderación: CTA, focus, enlaces activos.
+              </p>
+            </div>
+
+            <div>
+              <p className="eyebrow">Background</p>
+              <div className="mt-3 flex items-center gap-3">
+                <span
+                  className="inline-block h-10 w-10 rounded-md border border-line"
+                  style={{ backgroundColor: '#080908' }}
+                  aria-label="Background #080908"
+                />
+                <div>
+                  <p className="font-mono text-sm">#080908</p>
+                  <p className="text-xs muted">Sustituye a #000000</p>
+                </div>
+              </div>
+              <p className="mt-4 text-sm text-fg-3">
+                Reduce fatiga visual, mejor profundidad, más elegante. Las
+                superficies elevadas (#151815) y soft (#1b1f1b) se conservan.
+              </p>
+            </div>
+
+            <div>
+              <p className="eyebrow">Tipografía</p>
+              <div className="mt-3">
+                <p className="font-display text-2xl">Fraunces</p>
+                <p className="font-sans text-sm muted">Geist (sans) + Geist Mono</p>
+              </div>
+              <p className="mt-4 text-sm text-fg-3">
+                Fraunces aporta personalidad. Geist aporta limpieza. Sustituye
+                a "Inter única". Combinación memorable para una marca premium.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 pt-6 border-t border-line-2">
+            <p className="eyebrow">Regla</p>
+            <p className="mt-3 text-sm text-fg-3 max-w-2xl">
+              Todo cambio visual validado en producción sustituye automáticamente
+              al estándar anterior del DNA tras aprobación del Product Owner. El
+              DNA es un documento vivo. Primero producto. Después documentación.
+            </p>
+          </div>
+        </div>
+
+        <div className="mt-6">
+          <Link
+            to="/changelog"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Ver changelog v0.9 →
+          </Link>
+        </div>
+      </section>
+
       {/* PRINCIPIO FINAL */}
       <section className="mt-24 surface px-8 md:px-12 py-12 md:py-16 text-center">
         <p className="eyebrow">Principio fundamental</p>

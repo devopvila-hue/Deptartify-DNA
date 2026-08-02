@@ -461,3 +461,26 @@ Secciones publicadas: Brand (Logo, Colors, Typography, Iconography, Imagery,
 Motion), Design System (Buttons, Forms, Cards, Navigation, Feedback), Voice
 (Voice, Writing), Product (Product, Architecture, Security, QA), Company
 (Company, Press kit, Changelog).
+
+---
+
+## 2026-08-02 — v0.9 — Current Visual Standard
+
+**Decisión de producto:** el producto es ahora la fuente de verdad visual.
+El DNA deja de ser un documento estático. Se convierte en un documento
+vivo que evoluciona tras aprobación del Product Owner.
+
+**Cambios:**
+
+- **Acento oficial:** `#d8ff62` (sustituye a `#CCFF00`). Motivo:
+  identidad más premium, menos agresiva, ya validada en producción.
+- **Background oficial:** `#080908` (sustituye a `#000000`). Motivo:
+  reduce fatiga visual, mejor profundidad, más elegante.
+- **Tipografía oficial:** Fraunces (display) + Geist (sans) + Geist Mono
+  (mono). Sustituye a "Inter única". Motivo: Fraunces aporta
+  personalidad, Geist limpieza, combinación memorable para marca premium.
+- **Principio nuevo:** "El producto es la fuente de verdad visual. Todo
+  cambio validado durante Customer Zero sustituye automáticamente al
+  estándar anterior del DNA tras aprobación del Product Owner."
+
+Se añade la sección **"Current Visual Standard"** a la OverviewPage.
