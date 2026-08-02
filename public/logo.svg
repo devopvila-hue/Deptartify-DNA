@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 56" fill="none">
+  <rect x="0" y="0" width="56" height="56" rx="12" fill="#CCFF00"/>
+  <path d="M14 14h28v6H22.5v6H38v6H22.5v6H42v6H14V14z" fill="#000"/>
+  <text x="68" y="38" font-family="Inter, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.02em" fill="currentColor">Deptartify</text>
+</svg>
