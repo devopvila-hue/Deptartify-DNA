@@ -1,5 +1,5 @@
 import { Breadcrumb } from '../components/Breadcrumb';
-import { PageHeader, Section, Token } from '../components/Prose';
+import { PageHeader, Section, Token, Callout, BulletList } from '../components/Prose';
 
 export function FormsPage() {
   return (
@@ -103,6 +103,62 @@ export function FormsPage() {
           <Token name="input-padding-x" value="12px" />
           <Token name="input-padding-y" value="8px" />
         </div>
+      </Section>
+
+      <Section title="Cuándo usarlo">
+        <BulletList
+          items={[
+            'Recoger datos del usuario en cualquier vista autenticada.',
+            'Configuración, onboarding, búsqueda, filtros, mensajes.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Cuándo NO usarlo">
+        <BulletList
+          items={[
+            'Para acciones únicas — usa Button.',
+            'Para selección exclusiva >7 opciones — usa Select o List.',
+            'Para confirmar binario — usa Switch (estado persistente) o Checkbox (evento puntual).',
+          ]}
+        />
+      </Section>
+
+      <Section title="Buenas prácticas">
+        <BulletList
+          items={[
+            'Label siempre visible (no solo placeholder).',
+            'Helper text para instrucciones, no para errores.',
+            'Error text reemplaza al helper en estado de error.',
+            'Required marcado con texto visible, no solo con atributo HTML.',
+            'Validar al blur o al submit, no en cada keystroke.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Malas prácticas">
+        <Callout tone="warn" title="Evitar">
+          <BulletList
+            items={[
+              'Placeholder como label (desaparece al escribir y rompe a11y).',
+              'Errores que solo aparecen como color rojo sin texto.',
+              'Inputs sin label accesible (placeholder no cuenta).',
+              'Required sin indicación visual.',
+            ]}
+          />
+        </Callout>
+      </Section>
+
+      <Section title="Accesibilidad">
+        <BulletList
+          items={[
+            'Label asociado al input con htmlFor o wrapping.',
+            'Error con aria-invalid y aria-describedby apuntando al mensaje.',
+            'Helper text con aria-describedby.',
+            'Required con aria-required y texto visible.',
+            'Focus ring 2px accent siempre visible.',
+          ]}
+        />
       </Section>
     </>
   );

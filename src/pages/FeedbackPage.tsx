@@ -1,5 +1,5 @@
 import { Breadcrumb } from '../components/Breadcrumb';
-import { PageHeader, Section } from '../components/Prose';
+import { PageHeader, Section, Callout, BulletList } from '../components/Prose';
 
 export function FeedbackPage() {
   return (
@@ -53,6 +53,52 @@ export function FeedbackPage() {
             <p className="text-xs muted mt-0.5">Recibirás el resumen semanal cada lunes.</p>
           </div>
         </div>
+      </Section>
+
+      <Section title="Cuándo usarlo">
+        <BulletList
+          items={[
+            'Empty state cuando una sección no tiene datos.',
+            'Loading cuando el fetch está en curso.',
+            'Error cuando algo falló y el usuario puede actuar.',
+            'Toast cuando una acción puntual se completa o falla.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Cuándo NO usarlo">
+        <BulletList
+          items={[
+            'Empty state con solo icono y sin copy — confunde.',
+            'Spinner que nunca termina sin mensaje.',
+            'Toast para errores críticos — usa página de error dedicada.',
+            'Toast con CTA compleja — usa modal.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Buenas prácticas">
+        <BulletList
+          items={[
+            'Empty state: siempre incluye un CTA siguiente.',
+            'Loading: spinner visible + texto corto.',
+            'Error: copy accionable + botón reintentar cuando aplique.',
+            'Toast: cierre automático en 4–5s, sin acción obligatoria.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Malas prácticas">
+        <Callout tone="warn" title="Evitar">
+          <BulletList
+            items={[
+              'Mostrar empty state sin verificar que los datos cargaron.',
+              'Spinner que gira eternamente sin texto contextual.',
+              'Toast que aparece varias veces por la misma acción.',
+              'Mensajes de error que no dicen qué hacer.',
+            ]}
+          />
+        </Callout>
       </Section>
     </>
   );

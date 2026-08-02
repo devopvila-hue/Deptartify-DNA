@@ -1,5 +1,44 @@
 import { Breadcrumb } from '../components/Breadcrumb';
-import { PageHeader, Section, Callout } from '../components/Prose';
+import { PageHeader, Section, Callout, Table } from '../components/Prose';
+
+const RULES = [
+  { id: 'short', t: 'Frases cortas', d: 'Una idea por frase. Una acción por botón. Un beneficio por titular.' },
+  { id: 'active', t: 'Voz activa', d: '"Configura tu departamento" no "Tu departamento puede ser configurado".' },
+  { id: 'you', t: 'Tú, no nosotros', d: 'Habla en segunda persona. "Tu empresa", no "el sistema".' },
+  { id: 'case', t: 'Mayúsculas y puntuación', d: 'Sentence case en encabezados. Punto final en mensajes. Sin exclamaciones en producto. Sin emojis decorativos.' },
+];
+
+const BUTTONS = [
+  { ctx: 'Acción primaria', good: 'Crear cuenta', bad: '¡Regístrate ya!' },
+  { ctx: 'Acción destructiva', good: 'Eliminar cuenta', bad: 'Borrar definitivamente' },
+  { ctx: 'Acción neutral', good: 'Cancelar', bad: 'No, gracias' },
+  { ctx: 'Confirmación', good: 'Sí, eliminar', bad: 'OK' },
+];
+
+const ERRORS = [
+  { ctx: 'Validación', good: 'Introduce un email válido.', bad: 'Email inválido (RFC 5322)' },
+  { ctx: 'Red', good: 'No pudimos conectar. Revisa tu conexión.', bad: 'NetworkError: fetch failed' },
+  { ctx: 'Servidor 500', good: 'No pudimos completar la acción. Vuelve a intentarlo.', bad: 'Error 500 Internal Server Error' },
+  { ctx: 'Permisos', good: 'No tienes acceso a este recurso.', bad: '403 Forbidden' },
+];
+
+const SUCCESS = [
+  { ctx: 'Cambio guardado', good: 'Cambios guardados.', bad: 'Tu información ha sido actualizada correctamente.' },
+  { ctx: 'Cuenta creada', good: 'Cuenta creada. Te hemos enviado un correo.', bad: '¡Bienvenido a la plataforma!' },
+  { ctx: 'Elemento eliminado', good: 'Conversación eliminada.', bad: 'Se ha procedido con la eliminación del elemento seleccionado.' },
+];
+
+const EMPTY = [
+  { ctx: 'Sin datos', good: 'Aún no hay conversaciones. Inicia una para empezar.', bad: 'No se encontraron resultados en la base de datos.' },
+  { ctx: 'Sin búsqueda', good: 'Busca un departamento por nombre.', bad: 'Input vacío' },
+  { ctx: 'Sin permisos', good: 'Tu plan no incluye esta función. Habla con tu admin.', bad: 'Forbidden' },
+];
+
+const LOADING = [
+  { ctx: 'Carga corta', good: 'Cargando conversaciones…', bad: 'Por favor espere, esto puede tardar unos segundos.' },
+  { ctx: 'Procesando', good: 'Generando memoria corporativa…', bad: 'Procesando datos en segundo plano' },
+  { ctx: 'Spinner solo', good: '(sin texto — solo el spinner)', bad: 'Cargando, cargando, cargando…' },
+];
 
 export function WritingPage() {
   return (
@@ -11,46 +50,25 @@ export function WritingPage() {
         lead="Cómo se escribe Deptartify. Reglas mínimas para que cada texto suene como la misma persona."
       />
 
-      <Section title="Frases cortas">
-        <p>
-          Una idea por frase. Una acción por botón. Un beneficio por titular. Las frases
-          largas son legítimas cuando tienen estructura clara; las frases largas por inercia
-          no lo son.
-        </p>
+      <Section title="Reglas base">
+        <Table rows={[['Regla', 'Detalle'], ...RULES.map((r) => [r.t, r.d])]} />
       </Section>
 
-      <Section title="Voz activa">
+      <Section title="Botones">
         <p>
-          "Configura tu departamento" no "Tu departamento puede ser configurado". La voz
-          pasiva diluye. La activa responsabiliza y guía.
+          Texto del botón = la acción que ocurre. Sin pronombres, sin adverbios, sin signos
+          de admiración. Verbo en imperativo.
         </p>
+        <Table rows={[['Contexto', 'Sí', 'No'], ...BUTTONS.map((b) => [b.ctx, b.good, b.bad])]} />
       </Section>
 
-      <Section title="Tú, no nosotros">
-        <p>
-          Habla al usuario en segunda persona. "Tu empresa", "tu sala ejecutiva", "tu
-          configuración". Evita "el sistema", "la plataforma" cuando puedas decir "tú".
-        </p>
-      </Section>
-
-      <Section title="Mayúsculas y puntuación">
-        <p>
-          Sentence case en encabezados, navegación y botones. Title case solo en marketing
-          cuando aporta. Punto final en mensajes completos. Sin exclamaciones en copy de
-          producto. Sin emojis decorativos.
-        </p>
-      </Section>
-
-      <Section title="Errores que sí se muestran al usuario">
+      <Section title="Errores">
         <Callout tone="rule" title="Sí">
           <p>
             "No pudimos guardar los cambios. Vuelve a intentarlo." Frases concretas, en
             segunda persona, con acción posible.
           </p>
         </Callout>
-      </Section>
-
-      <Section title="Errores que nunca se muestran al usuario">
         <Callout tone="warn" title="No">
           <p>
             Códigos HTTP, nombres de tabla, mensajes del proveedor, stack traces, rutas
@@ -58,6 +76,19 @@ export function WritingPage() {
             es responsabilidad del frontend.
           </p>
         </Callout>
+        <Table rows={[['Contexto', 'Sí', 'No'], ...ERRORS.map((e) => [e.ctx, e.good, e.bad])]} />
+      </Section>
+
+      <Section title="Éxito">
+        <Table rows={[['Contexto', 'Sí', 'No'], ...SUCCESS.map((s) => [s.ctx, s.good, s.bad])]} />
+      </Section>
+
+      <Section title="Estados vacíos">
+        <Table rows={[['Contexto', 'Sí', 'No'], ...EMPTY.map((e) => [e.ctx, e.good, e.bad])]} />
+      </Section>
+
+      <Section title="Loading">
+        <Table rows={[['Contexto', 'Sí', 'No'], ...LOADING.map((l) => [l.ctx, l.good, l.bad])]} />
       </Section>
 
       <Section title="Onboarding">

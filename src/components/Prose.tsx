@@ -40,17 +40,23 @@ export function Code({ children }: { children: ReactNode }) {
   );
 }
 
-export function Table({ rows }: { rows: Array<[string, string]> }) {
+export function Table({ rows }: { rows: Array<readonly string[]> }) {
   return (
     <div className="surface mt-6 overflow-hidden">
       <table className="w-full text-sm">
         <tbody>
-          {rows.map(([k, v]) => (
-            <tr key={k} className="border-b border-line-2 last:border-0">
-              <td className="py-3 px-4 muted w-1/3 align-top font-medium">{k}</td>
-              <td className="py-3 px-4 text-fg-2">{v}</td>
-            </tr>
-          ))}
+          {rows.map((row, i) => {
+            const first = row[0] ?? '';
+            const rest = row.slice(1);
+            return (
+              <tr key={`${first}-${i}`} className="border-b border-line-2 last:border-0">
+                <td className="py-3 px-4 muted w-1/3 align-top font-medium">{first}</td>
+                {rest.map((cell, j) => (
+                  <td key={j} className="py-3 px-4 text-fg-2 align-top">{cell}</td>
+                ))}
+              </tr>
+            );
+          })}
         </tbody>
       </table>
     </div>

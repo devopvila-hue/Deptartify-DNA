@@ -77,6 +77,10 @@ export const navGroups: NavGroup[] = [
           { path: '/design-system/cards', label: 'Cards', component: lazyPage(() => import('./pages/CardsPage').then((m) => ({ default: m.CardsPage }))) },
           { path: '/design-system/navigation', label: 'Navigation', component: lazyPage(() => import('./pages/NavigationPage').then((m) => ({ default: m.NavigationPage }))) },
           { path: '/design-system/feedback', label: 'Feedback', component: lazyPage(() => import('./pages/FeedbackPage').then((m) => ({ default: m.FeedbackPage }))) },
+          { path: '/design-system/components', label: 'Components', component: lazyPage(() => import('./pages/ComponentsPage').then((m) => ({ default: m.ComponentsPage }))) },
+          { path: '/design-system/tokens', label: 'Tokens', component: lazyPage(() => import('./pages/TokensPage').then((m) => ({ default: m.TokensPage }))) },
+          { path: '/design-system/layouts', label: 'Layouts', component: lazyPage(() => import('./pages/LayoutsPage').then((m) => ({ default: m.LayoutsPage }))) },
+          { path: '/design-system/accessibility', label: 'Accessibility', component: lazyPage(() => import('./pages/AccessibilityPage').then((m) => ({ default: m.AccessibilityPage }))) },
         ],
       },
     ],
@@ -122,3 +126,5 @@ void FormsPage;
 void CardsPage;
 void NavigationPage;
 void FeedbackPage;
+// New pages (Components, Tokens, Layouts, Accessibility) are loaded
+// lazily only — no `void` needed and no static import.

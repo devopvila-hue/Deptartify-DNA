@@ -1,5 +1,5 @@
 import { Breadcrumb } from '../components/Breadcrumb';
-import { PageHeader, Section, Token } from '../components/Prose';
+import { PageHeader, Section, Token, Callout, BulletList } from '../components/Prose';
 
 export function CardsPage() {
   return (
@@ -54,6 +54,59 @@ export function CardsPage() {
           <Token name="card-padding" value="24px" />
           <Token name="card-shadow" value="--shadow-card" />
         </div>
+      </Section>
+
+      <Section title="Cuándo usarlo">
+        <BulletList
+          items={[
+            'Agrupar contenido relacionado que el usuario percibe como una unidad.',
+            'Listar elementos comparables (departamentos, tareas, conversaciones).',
+            'Resaltar una sección diferenciada del flujo principal.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Cuándo NO usarlo">
+        <BulletList
+          items={[
+            'Cuando el contenido es lineal y cabe en una sola lista — usa List.',
+            'Para mostrar un único valor — usa KPI Card.',
+            'Para envolver toda la página — usa Section o PageHeader.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Variantes">
+        <BulletList
+          items={[
+            'Base — surface + line-2 border + radius-lg. Sin interacción.',
+            'Interactiva — toda la card es un link. Hover: border line. focus-ring.',
+            'Anidada — surface-2 dentro de una surface. Reserva para casos justificados.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Buenas prácticas">
+        <BulletList
+          items={[
+            'Padding consistente: 24px en todos los lados.',
+            'Jerarquía interna con eyebrow + título + descripción.',
+            'Si la card es interactiva, el área completa debe ser focusable.',
+          ]}
+        />
+      </Section>
+
+      <Section title="Malas prácticas">
+        <Callout tone="warn" title="Evitar">
+          <BulletList
+            items={[
+              'Cards sin contenido suficiente (un solo párrafo aislado).',
+              'Mezclar radius-md y radius-lg en cards del mismo grid.',
+              'Cards con sombra fuerte o glow decorativo.',
+              'Cards que parecen botones pero no responden a Enter.',
+            ]}
+          />
+        </Callout>
       </Section>
     </>
   );
