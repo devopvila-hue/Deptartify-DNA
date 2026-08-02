@@ -132,6 +132,40 @@ export function OverviewPage() {
         </div>
       </section>
 
+      {/* SOURCE OF TRUTH */}
+      <section className="mt-24">
+        <p className="eyebrow">Source of Truth</p>
+        <h2 className="display-2 mt-4 max-w-3xl">
+          Deptartify-DNA es la única referencia oficial del diseño.
+        </h2>
+        <p className="lead mt-6 max-w-2xl">
+          Antes de modificar <code className="font-mono text-sm">departia</code>,{' '}
+          <code className="font-mono text-sm">opencloud-client</code> o cualquier
+          producto futuro, el agente debe consultar primero Deptartify-DNA. Si un
+          componente no existe, primero se crea aquí; después se reutiliza.
+        </p>
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Regla</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— Ningún agente inventa un componente nuevo fuera del DNA.</li>
+              <li>— Si falta, se documenta primero aquí; después se implementa en destino.</li>
+              <li>— Los tokens se importan, no se redefinen.</li>
+              <li>— Las decisiones visuales se toman aquí, no en cada producto.</li>
+            </ul>
+          </div>
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Productos Deptartify</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— <code className="font-mono">departia</code> — landing pública.</li>
+              <li>— <code className="font-mono">opencloud-client</code> — aplicación autenticada.</li>
+              <li>— <code className="font-mono">Deptartify-DNA</code> — manual oficial (este sitio).</li>
+              <li>— Futuros productos — usan la misma base visual.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
       {/* PRINCIPIO FINAL */}
       <section className="mt-24 surface px-8 md:px-12 py-12 md:py-16 text-center">
         <p className="eyebrow">Principio fundamental</p>

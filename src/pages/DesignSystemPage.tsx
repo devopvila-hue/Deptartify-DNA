@@ -21,6 +21,10 @@ export function DesignSystemPage() {
             { to: '/design-system/cards', t: 'Cards', d: 'Superficies y composición.' },
             { to: '/design-system/navigation', t: 'Navigation', d: 'Header, sidebar, menú móvil.' },
             { to: '/design-system/feedback', t: 'Feedback', d: 'Estados vacíos, loading, error.' },
+            { to: '/design-system/components', t: 'Catálogo de componentes', d: 'Inventario completo de los 50+ componentes.' },
+            { to: '/design-system/tokens', t: 'Tokens', d: 'Spacing, radius, shadow, z-index, breakpoints.' },
+            { to: '/design-system/layouts', t: 'Layouts', d: 'Diez layouts canónicos.' },
+            { to: '/design-system/accessibility', t: 'Accessibility', d: 'Checklist WCAG 2.1 AA.' },
           ].map((c) => (
             <Link
               key={c.to}
@@ -43,6 +47,16 @@ export function DesignSystemPage() {
             'Nada de glow, nada de gradiente decorativo, nada de sombra fuerte.',
           ]}
         />
+      </Section>
+
+      <Section title="Source of Truth">
+        <p>
+          Deptartify-DNA es la única referencia oficial del diseño. Antes de modificar
+          cualquier producto Deptartify, se consulta este manual. Si un componente no
+          existe, primero se documenta aquí, después se implementa en destino. Los
+          tokens se importan, no se redefinen. Las decisiones visuales se toman aquí,
+          no en cada producto.
+        </p>
       </Section>
 
       <Pager
