@@ -7,6 +7,89 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.7 — Department Marketplace Bible
+
+Documentación funcional del Marketplace interno con el que OpenCloud
+instala, licencia, suspende y amplía departamentos completos. Cierra el
+ciclo de la capa operativa al definir el sistema que materializa las
+Department Bibles.
+
+**Añadido:**
+
+- Página `/company/marketplace` — **Department Marketplace Bible**, 20
+  secciones funcionales:
+  1. Qué es (problema que resuelve, propuesta, razón de ser).
+  2. Qué NO es (no vende agentes, modelos, prompts ni automatizaciones
+     sueltas; vende departamentos completos).
+  3. Filosofía (Deptartify vende capacidad, OpenCloud la instala, cada
+     departamento es un equipo de trabajo completo).
+  4. **Department Catalog** — ficha canónica con 12 campos obligatorios
+     (nombre, descripción, categoría, versión, licencia, manager,
+     empleados IA, conectores, skills, applications, dependencias,
+     requisitos).
+  5. **Department Lifecycle** — 10 estados: Available → Installed →
+     Licensed → Provisioned → Configured → Onboarding → Ready →
+     Active → Suspended → Removed.
+  6. **Instalación** — flujo lineal de 8 pasos (Marketplace → Compra →
+     Provisioning Engine → Manager → Employees → Corporate Memory →
+     Quick Actions → Departamento operativo).
+  7. **Licencias** — Starter, Professional, Business, Enterprise con
+     filosofía de capacidad, sin pricing público.
+  8. **Evolución** — un departamento sube de licencia sumando capacidad,
+     nunca sustituye lo existente.
+  9. **Suspensión** — al expirar la licencia el departamento pasa a
+     Suspended: configuración, memoria, workflows, historial y agentes
+     se conservan. Renovación reversible.
+  10. **Department Manager** — un único manager por departamento;
+      Executive Director interactúa únicamente con managers.
+  11. **Employees** — empleados IA pertenecen al manager, nunca se
+      venden individualmente.
+  12. **Connectors** — papel y ejemplos (Google, Microsoft, Slack,
+      GitHub, Stripe, HubSpot, Twenty CRM, Salesforce, Pipedrive).
+  13. **Skills** — capacidades reutilizables (OCR, Vision, Speech, SEO,
+      Translation, Summaries, Reasoning, Sentiment, Classification,
+      Retrieval, Embeddings, Tool use).
+  14. **Applications** — productos completos (Twenty CRM, ERPNext,
+      Plane, OpenProject, Evolution API, Cal, Documenso, Mattermost,
+      n8n, Coolify, Mautic, Plausible).
+  15. **Provisioning Engine** — contrato funcional de 7 etapas (recibe,
+      valida, reserva, despliega, aplica, notifica, mantiene).
+  16. **Golden Image** — imagen base inmutable por versión de
+      departamento; misma Bible activa = misma Golden Image activa.
+  17. **Quick Actions** — ningún departamento entregado por el
+      Marketplace arranca sin Quick Actions visibles.
+  18. **Executive Director** — interacción con el Marketplace:
+      recomendaciones explícitas de departamento nuevo, upgrade,
+      aplicaciones, skills. Sin auto-instalación.
+  19. **Pricing Philosophy** — vende departamentos, no IA; sin
+      facturación por tokens, prompts o uso de modelo.
+  20. **Visión futura** — catálogo navegable, instalación con un clic,
+      empresa operativa sin integraciones manuales.
+
+- Entrada en `nav.ts` con carga perezosa junto al grupo Company.
+- Entrada en `sitemap.xml` con prioridad 0.9 (alta — referencia
+  operativa del Marketplace).
+- Nuevo bloque dedicado **Marketplace** en OverviewPage entre
+  Department Bibles y Source of Truth, con CTA principal a la Bible.
+- Acceso rápido desde OverviewPage a `/company/marketplace`.
+- CTA destacado en la sección Source of Truth junto a Executive
+  Director Bible.
+- Destacado nuevo en la grid `Destacados` con copy corto.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00).
+- Familia tipográfica (Inter).
+- Componentes existentes.
+- Identidad visual.
+- Premium Glass.
+- AI Contract.
+- Executive Director Bible (v0.5).
+- Las 15 Department Bibles (v0.6).
+- Cualquier ruta o comportamiento del DNA existente.
+
+---
+
 ## 2026-08-02 — v0.6 — Department Bibles
 
 Se documenta la capa operativa de Deptartify. Cada departamento de la empresa

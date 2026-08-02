@@ -89,6 +89,7 @@ export function OverviewPage() {
             { to: '/design-system/buttons', t: 'Botones', d: 'Estados, jerarquía, foco visible.' },
             { to: '/contract', t: 'AI Contract', d: 'Norma oficial para todos los agentes.' },
             { to: '/company/executive-director', t: 'Executive Director', d: 'Cómo piensa y opera el Director Ejecutivo.' },
+            { to: '/company/marketplace', t: 'Department Marketplace', d: 'Cómo se instalan, licencionan y evolucionan los departamentos.' },
             { to: '/landing', t: 'Landing Guidelines', d: 'Manual para construir landings.' },
             { to: '/application', t: 'Application Guidelines', d: 'Manual para construir aplicaciones.' },
             { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
@@ -141,6 +142,7 @@ export function OverviewPage() {
             { to: '/landing', t: 'Landing Guidelines' },
             { to: '/application', t: 'Application Guidelines' },
             { to: '/company/executive-director', t: 'Executive Director' },
+            { to: '/company/marketplace', t: 'Department Marketplace' },
             { to: '/company/departments/marketing', t: 'Marketing' },
             { to: '/company/departments/sales', t: 'Sales' },
             { to: '/company/departments/customer-success', t: 'Customer Success' },
@@ -220,6 +222,48 @@ export function OverviewPage() {
         </div>
       </section>
 
+      {/* MARKETPLACE */}
+      <section className="mt-24">
+        <p className="eyebrow">Marketplace</p>
+        <h2 className="display-2 mt-4 max-w-3xl">
+          Departamentos completos, no piezas sueltas.
+        </h2>
+        <p className="lead mt-6 max-w-2xl">
+          El Department Marketplace entrega departamentos completos con
+          manager, empleados, memoria, conectores, skills y applications ya
+          enlazados. La licencia es empresarial, no por uso. El ciclo de
+          vida es estricto y reversible.
+        </p>
+        <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Filosofía</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— Deptartify vende capacidad empresarial completa.</li>
+              <li>— OpenCloud instala esa capacidad como un departamento.</li>
+              <li>— No se factura por IA, modelos, prompts o tokens.</li>
+              <li>— El cliente compra un equipo, no una API.</li>
+            </ul>
+          </div>
+          <div className="surface-2 px-6 py-5">
+            <p className="eyebrow">Cobertura contractual</p>
+            <ul className="mt-3 space-y-2 text-sm text-fg-3">
+              <li>— Department Catalog y ficha de cada departamento.</li>
+              <li>— Department Lifecycle: 10 estados con condiciones estrictas.</li>
+              <li>— Instalación, licencias Starter → Enterprise, evolución.</li>
+              <li>— Suspensión reversible, Provisioning Engine, Golden Image.</li>
+            </ul>
+          </div>
+        </div>
+        <div className="mt-6">
+          <Link
+            to="/company/marketplace"
+            className="inline-flex items-center gap-2 rounded-md bg-accent px-5 py-3 text-sm font-semibold text-black hover:opacity-90 transition focus-ring"
+          >
+            Leer el Department Marketplace Bible →
+          </Link>
+        </div>
+      </section>
+
       {/* SOURCE OF TRUTH */}
       <section className="mt-24">
         <p className="eyebrow">Source of Truth</p>
@@ -278,6 +322,12 @@ export function OverviewPage() {
             className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
           >
             Executive Director Bible →
+          </Link>
+          <Link
+            to="/company/marketplace"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Department Marketplace Bible →
           </Link>
           <Link
             to="/company/departments/marketing"

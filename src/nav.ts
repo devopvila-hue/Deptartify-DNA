@@ -112,6 +112,7 @@ export const navGroups: NavGroup[] = [
       { path: '/landing', label: 'Landing Guidelines', component: lazyPage(() => import('./pages/LandingGuidelinesPage').then((m) => ({ default: m.LandingGuidelinesPage }))) },
       { path: '/application', label: 'Application Guidelines', component: lazyPage(() => import('./pages/ApplicationGuidelinesPage').then((m) => ({ default: m.ApplicationGuidelinesPage }))) },
       { path: '/company/executive-director', label: 'Executive Director', component: lazyPage(() => import('./pages/ExecutiveDirectorBiblePage').then((m) => ({ default: m.ExecutiveDirectorBiblePage }))) },
+      { path: '/company/marketplace', label: 'Department Marketplace', component: lazyPage(() => import('./pages/MarketplaceBiblePage').then((m) => ({ default: m.MarketplaceBiblePage }))) },
       { path: '/company/departments/marketing', label: 'Marketing', component: lazyPage(() => import('./pages/DepartmentMarketingBiblePage').then((m) => ({ default: m.DepartmentMarketingBiblePage }))) },
       { path: '/company/departments/sales', label: 'Sales', component: lazyPage(() => import('./pages/DepartmentSalesBiblePage').then((m) => ({ default: m.DepartmentSalesBiblePage }))) },
       { path: '/company/departments/customer-success', label: 'Customer Success', component: lazyPage(() => import('./pages/DepartmentCustomerSuccessBiblePage').then((m) => ({ default: m.DepartmentCustomerSuccessBiblePage }))) },
