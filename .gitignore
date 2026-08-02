@@ -37,7 +37,7 @@ tsconfig.app.tsbuildinfo
 tsconfig.node.tsbuildinfo
 node_modules/
 dist/
-pnpm-lock.yaml
+
 *.local
 .cache/
 .tmp/
