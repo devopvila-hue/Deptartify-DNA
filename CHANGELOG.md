@@ -7,6 +7,42 @@ Formato: `YYYY-MM-DD — Título — Resumen`.
 
 ---
 
+## 2026-08-02 — v0.3 — Enterprise visual language + AI Contract
+
+Se añade el lenguaje visual definitivo de Deptartify y el contrato normativo
+que todos los agentes deben respetar al trabajar sobre cualquier repositorio
+Deptartify.
+
+**Añadido:**
+
+- Página `/brand/premium-glass` — Lenguaje visual **Premium Glass**:
+  filosofía, regla 90/10 (90% superficie mate / 10% cristal), dónde se permite
+  (top nav, sidebar flotante, dropdown, context menu, command palette, modal,
+  drawer, popover, tooltip, KPI principales de Executive Room), dónde está
+  prohibido (forms, tablas, chat, listas, settings, etc.), 10 tokens oficiales,
+  implementación de referencia, errores comunes.
+- Página `/contract` — **AI Implementation Contract**: Source of Truth,
+  Component Policy (lista de nombres prohibidos), Token Policy (valores
+  arbitrarios prohibidos), Color Policy (paleta cerrada), Design Policy
+  (Material/Flowbite/shadcn sin aprobación), Component Creation Policy
+  (orden de 5 pasos), Refactor Policy, Prompt Policy (plantilla obligatoria
+  para invocar agentes), consecuencias de incumplimiento.
+- Tokens Premium Glass añadidos a `/design-system/tokens`:
+  `--glass-background`, `--glass-surface`, `--glass-border`, `--glass-opacity`,
+  `--glass-blur`, `--glass-shadow`, `--glass-overlay`, `--glass-hover`,
+  `--glass-focus`, `--glass-active`.
+- Entradas en `sitemap.xml` para `/brand/premium-glass` y `/contract`.
+- Enlace destacado al AI Contract desde la sección Source of Truth de la home.
+
+**Sin cambios:**
+
+- Paleta cerrada (#000000 + #CCFF00). Cero colores nuevos.
+- Familia tipográfica (Inter). Cero sustituciones.
+- Componentes existentes. Cero modificaciones.
+- Identidad visual. Cero reinterpretaciones.
+
+---
+
 ## 2026-08-02 — v0.2 — Source of Truth activado
 
 Deptartify-DNA pasa a ser la única referencia oficial del diseño para todos

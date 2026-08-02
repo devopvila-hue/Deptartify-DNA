@@ -1,6 +1,7 @@
 import { Breadcrumb } from '../components/Breadcrumb';
 import { PageHeader, Section, Token, Callout, BulletList, Table } from '../components/Prose';
 
+
 export function TokensPage() {
   return (
     <>
@@ -221,6 +222,33 @@ export function TokensPage() {
           Cuatro niveles. Cualquier superficie cae en uno. No existen niveles
           intermedios ni sombras acumulativas.
         </p>
+      </Section>
+
+      <Section title="Premium Glass">
+        <p>
+          Tokens exclusivos del lenguaje Premium Glass. Solo se usan en las
+          superficies donde la regla 90/10 lo permite. Ver{' '}
+          <a className="text-accent hover:opacity-80" href="/brand/premium-glass">Premium Glass</a>{' '}
+          para los detalles de cuándo aplicar cada uno.
+        </p>
+        <div className="surface-2 px-6 py-4">
+          <Token name="--glass-background" value="rgba(10, 10, 10, 0.72)" />
+          <Token name="--glass-surface" value="rgba(20, 20, 20, 0.72)" />
+          <Token name="--glass-border" value="1px solid rgba(255, 255, 255, 0.06)" />
+          <Token name="--glass-opacity" value="0.72 (rango 0.70-0.80)" />
+          <Token name="--glass-blur" value="backdrop-filter: blur(14px)" />
+          <Token name="--glass-shadow" value="0 12px 32px -16px rgba(0, 0, 0, 0.7)" />
+          <Token name="--glass-overlay" value="rgba(0, 0, 0, 0.6) backdrop" />
+          <Token name="--glass-hover" value="bg → 0.78 opacity · 120ms ease-out" />
+          <Token name="--glass-focus" value="outline 2px solid var(--color-accent) · offset 2px" />
+          <Token name="--glass-active" value="transform scale(0.97) · 80ms ease-out" />
+        </div>
+        <Callout tone="rule" title="Regla">
+          <p>
+            Ningún valor glass se hardcodea. Cada producto importa los tokens del
+            DNA y compone a partir de ellos. El 10% es la cuota máxima de uso.
+          </p>
+        </Callout>
       </Section>
 
       <Section title="Resumen canónico">
