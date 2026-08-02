@@ -33,6 +33,7 @@ export function BrandPage() {
             { to: '/brand/iconography', t: 'Iconography', d: 'Una sola familia visual.' },
             { to: '/brand/imagery', t: 'Imagery', d: 'Fotografía, ilustración, fondos.' },
             { to: '/brand/motion', t: 'Motion', d: 'Duración, easing, reduced motion.' },
+            { to: '/brand/premium-glass', t: 'Premium Glass', d: 'Lenguaje visual enterprise. 90/10.' },
           ].map((c) => (
             <Link
               key={c.to}

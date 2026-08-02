@@ -85,10 +85,10 @@ export function OverviewPage() {
           {[
             { to: '/brand/logo', t: 'Logo', d: 'Variantes, zona de seguridad, usos incorrectos.' },
             { to: '/brand/colors', t: 'Colores', d: 'Una paleta cerrada. Negro, acento, neutros.' },
+            { to: '/brand/premium-glass', t: 'Premium Glass', d: 'Lenguaje visual. 90/10. Solo en superficies flotantes.' },
             { to: '/design-system/buttons', t: 'Botones', d: 'Estados, jerarquía, foco visible.' },
+            { to: '/contract', t: 'AI Contract', d: 'Norma oficial para todos los agentes.' },
             { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
-            { to: '/architecture', t: 'Arquitectura', d: 'Capas, agentes, orquestación.' },
-            { to: '/press-kit', t: 'Press kit', d: 'Logos descargables y boilerplate.' },
           ].map((c) => (
             <Link
               key={c.to}
@@ -163,6 +163,14 @@ export function OverviewPage() {
               <li>— Futuros productos — usan la misma base visual.</li>
             </ul>
           </div>
+        </div>
+        <div className="mt-6">
+          <Link
+            to="/contract"
+            className="inline-flex items-center gap-2 rounded-md border border-line bg-surface px-5 py-3 text-sm font-semibold text-fg hover:bg-surface-2 transition focus-ring"
+          >
+            Leer el AI Implementation Contract →
+          </Link>
         </div>
       </section>
 

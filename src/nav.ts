@@ -60,6 +60,7 @@ export const navGroups: NavGroup[] = [
           { path: '/brand/iconography', label: 'Iconography', component: lazyPage(() => import('./pages/IconographyPage').then((m) => ({ default: m.IconographyPage }))) },
           { path: '/brand/imagery', label: 'Imagery', component: lazyPage(() => import('./pages/ImageryPage').then((m) => ({ default: m.ImageryPage }))) },
           { path: '/brand/motion', label: 'Motion', component: lazyPage(() => import('./pages/MotionPage').then((m) => ({ default: m.MotionPage }))) },
+          { path: '/brand/premium-glass', label: 'Premium Glass', component: lazyPage(() => import('./pages/PremiumGlassPage').then((m) => ({ default: m.PremiumGlassPage }))) },
         ],
       },
     ],
@@ -107,6 +108,7 @@ export const navGroups: NavGroup[] = [
       { path: '/company', label: 'Company', component: CompanyPage },
       { path: '/press-kit', label: 'Press kit', component: PressKitPage },
       { path: '/changelog', label: 'Changelog', component: ChangelogPage },
+      { path: '/contract', label: 'AI Contract', component: lazyPage(() => import('./pages/AiContractPage').then((m) => ({ default: m.AiContractPage }))) },
     ],
   },
 ];
