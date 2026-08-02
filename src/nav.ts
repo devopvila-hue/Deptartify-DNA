@@ -111,6 +111,7 @@ export const navGroups: NavGroup[] = [
       { path: '/contract', label: 'AI Contract', component: lazyPage(() => import('./pages/AiContractPage').then((m) => ({ default: m.AiContractPage }))) },
       { path: '/landing', label: 'Landing Guidelines', component: lazyPage(() => import('./pages/LandingGuidelinesPage').then((m) => ({ default: m.LandingGuidelinesPage }))) },
       { path: '/application', label: 'Application Guidelines', component: lazyPage(() => import('./pages/ApplicationGuidelinesPage').then((m) => ({ default: m.ApplicationGuidelinesPage }))) },
+      { path: '/company/executive-director', label: 'Executive Director', component: lazyPage(() => import('./pages/ExecutiveDirectorBiblePage').then((m) => ({ default: m.ExecutiveDirectorBiblePage }))) },
     ],
   },
 ];
