@@ -14,16 +14,20 @@ export function LogoPage() {
       <Section title="Versiones">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
           <div className="surface px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Departify logo principal" width={120} height={28} className="h-8 w-auto" />
+            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }}>
+              <img src="/brand/assets/logo-white.svg" alt="Departify logo principal" width={120} height={28} className="h-8 w-auto" />
+            </div>
             <p className="text-xs muted">Principal</p>
           </div>
           <div className="surface px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
+            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }}>
+              <img src="/brand/assets/icon.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
+            </div>
             <p className="text-xs muted">Isotipo</p>
           </div>
           <div className="surface bg-fg text-bg px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }} className="bg-bg rounded-md p-1">
-              <img src="/logo.svg" alt="Departify logo negativo" width={120} height={28} className="h-8 w-auto" />
+            <div className="bg-bg rounded-md p-1">
+              <img src="/brand/assets/logo-white.svg" alt="Departify logo negativo" width={120} height={28} className="h-8 w-auto" />
             </div>
             <p className="text-xs opacity-70">Negativo (sobre claro)</p>
           </div>
@@ -64,9 +68,12 @@ export function LogoPage() {
 
       <Section title="Descarga">
         <div className="flex flex-wrap gap-3">
-          <Cta to="/logo.svg">Descargar logo.svg</Cta>
-          <Cta to="/logo-mono.svg" secondary>Descargar logo-mono.svg</Cta>
-          <Cta to="/favicon.svg" secondary>Descargar favicon.svg</Cta>
+          <Cta to="/brand/assets/logo.svg">Descargar logo.svg</Cta>
+          <Cta to="/brand/assets/logo-white.svg" secondary>Descargar logo-white.svg</Cta>
+          <Cta to="/brand/assets/logo-black.svg" secondary>Descargar logo-black.svg</Cta>
+          <Cta to="/brand/assets/icon.svg" secondary>Descargar icon.svg</Cta>
+          <Cta to="/brand/assets/wordmark.svg" secondary>Descargar wordmark.svg</Cta>
+          <Cta to="/brand/assets/favicon.svg" secondary>Descargar favicon.svg</Cta>
         </div>
         <Callout tone="note" title="Los archivos SVG son la fuente oficial de verdad.">
           Para PNG, exportar desde SVG a 1×, 2×, 3×. No se distribuyen PNG pre-renderizados

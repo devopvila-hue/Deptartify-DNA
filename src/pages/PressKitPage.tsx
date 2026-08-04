@@ -14,25 +14,31 @@ export function PressKitPage() {
       <Section title="Logos">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
           <div className="surface p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Departify logo principal" width={140} height={32} className="h-8 w-auto" />
+            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }}>
+              <img src="/brand/assets/logo-white.svg" alt="Departify logo principal" width={140} height={32} className="h-8 w-auto" />
+            </div>
             <p className="text-xs muted">Principal</p>
           </div>
           <div className="surface p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
+            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }}>
+              <img src="/brand/assets/icon.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
+            </div>
             <p className="text-xs muted">Isotipo</p>
           </div>
           <div className="surface bg-fg text-bg p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <div style={{ filter: 'invert(1) hue-rotate(180deg)' }} className="bg-bg rounded-md p-1">
-              <img src="/logo.svg" alt="Departify logo monocromo" width={140} height={32} className="h-8 w-auto" />
+            <div className="bg-bg rounded-md p-1">
+              <img src="/brand/assets/logo-white.svg" alt="Departify logo monocromo" width={140} height={32} className="h-8 w-auto" />
             </div>
             <p className="text-xs opacity-70">Monocromo</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-3 mt-4">
-          <Cta to="/logo.svg">Descargar logo.svg</Cta>
-          <Cta to="/logo-mono.svg" secondary>Descargar logo-mono.svg</Cta>
-          <Cta to="/favicon.svg" secondary>Descargar favicon.svg</Cta>
-          <Cta to="/og-image.svg" secondary>Descargar og-image.svg</Cta>
+          <Cta to="/brand/assets/logo.svg">Descargar logo.svg</Cta>
+          <Cta to="/brand/assets/logo-white.svg" secondary>Descargar logo-white.svg</Cta>
+          <Cta to="/brand/assets/logo-black.svg" secondary>Descargar logo-black.svg</Cta>
+          <Cta to="/brand/assets/icon.svg" secondary>Descargar icon.svg</Cta>
+          <Cta to="/brand/assets/wordmark.svg" secondary>Descargar wordmark.svg</Cta>
+          <Cta to="/brand/assets/favicon.svg" secondary>Descargar favicon.svg</Cta>
         </div>
       </Section>
 
