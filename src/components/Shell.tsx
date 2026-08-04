@@ -23,7 +23,7 @@ export function Shell({ children }: { children?: ReactNode }) {
         <div className="mx-auto max-w-[1400px] px-5 md:px-8 py-12 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
           <div className="flex items-center gap-3">
             <Logo size={28} />
-            <span className="fine text-xs">Deptartify DNA · Identity system v0.1</span>
+            <span className="fine text-xs">Departify DNA · Identity system v0.1</span>
           </div>
           <nav className="flex flex-wrap items-center gap-5 text-sm muted">
             <Link to="/brand" className="hover:text-fg transition">Brand</Link>

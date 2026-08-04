@@ -8,22 +8,22 @@ export function PressKitPage() {
       <PageHeader
         eyebrow="Company · Press kit"
         title="Press kit"
-        lead="Logos, paleta, descripciones y boilerplate. Para medios, partners, conferenciantes y quien necesite Deptartify en su publicación."
+        lead="Logos, paleta, descripciones y boilerplate. Para medios, partners, conferenciantes y quien necesite Departify en su publicación."
       />
 
       <Section title="Logos">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
           <div className="surface p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Deptartify logo principal" width={140} height={32} className="h-8 w-auto" />
+            <img src="/logo.svg" alt="Departify logo principal" width={140} height={32} className="h-8 w-auto" />
             <p className="text-xs muted">Principal</p>
           </div>
           <div className="surface p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Deptartify isotipo" width={56} height={56} className="h-14 w-14" />
+            <img src="/logo.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
             <p className="text-xs muted">Isotipo</p>
           </div>
           <div className="surface bg-fg text-bg p-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
             <div style={{ filter: 'invert(1) hue-rotate(180deg)' }} className="bg-bg rounded-md p-1">
-              <img src="/logo.svg" alt="Deptartify logo monocromo" width={140} height={32} className="h-8 w-auto" />
+              <img src="/logo.svg" alt="Departify logo monocromo" width={140} height={32} className="h-8 w-auto" />
             </div>
             <p className="text-xs opacity-70">Monocromo</p>
           </div>
@@ -46,7 +46,7 @@ export function PressKitPage() {
 
       <Section title="Boilerplate — descripción corta">
         <div className="surface p-6 font-mono text-sm">
-          Deptartify es la plataforma operativa que dirige una empresa entera. El Director
+          Departify es la plataforma operativa que dirige una empresa entera. El Director
           Ejecutivo delega a departamentos, los departamentos ejecutan, los resultados
           llegan al usuario.
         </div>
@@ -54,7 +54,7 @@ export function PressKitPage() {
 
       <Section title="Boilerplate — descripción larga">
         <div className="surface p-6 font-mono text-sm">
-          Deptartify es una plataforma operativa para empresas. El usuario habla con un
+          Departify es una plataforma operativa para empresas. El usuario habla con un
           Director Ejecutivo que descompone cada intención en un plan. Cada paso del plan
           se delega a un departamento — Marketing, Ventas, Operaciones, Finanzas, Personas
           o Producto. Los departamentos ejecutan, devuelven resultados, y el Director los

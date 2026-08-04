@@ -14,16 +14,16 @@ export function LogoPage() {
       <Section title="Versiones">
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-2">
           <div className="surface px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Deptartify logo principal" width={120} height={28} className="h-8 w-auto" />
+            <img src="/logo.svg" alt="Departify logo principal" width={120} height={28} className="h-8 w-auto" />
             <p className="text-xs muted">Principal</p>
           </div>
           <div className="surface px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
-            <img src="/logo.svg" alt="Deptartify isotipo" width={56} height={56} className="h-14 w-14" />
+            <img src="/logo.svg" alt="Departify isotipo" width={56} height={56} className="h-14 w-14" />
             <p className="text-xs muted">Isotipo</p>
           </div>
           <div className="surface bg-fg text-bg px-6 py-8 flex flex-col items-center justify-center gap-4 min-h-[180px]">
             <div style={{ filter: 'invert(1) hue-rotate(180deg)' }} className="bg-bg rounded-md p-1">
-              <img src="/logo.svg" alt="Deptartify logo negativo" width={120} height={28} className="h-8 w-auto" />
+              <img src="/logo.svg" alt="Departify logo negativo" width={120} height={28} className="h-8 w-auto" />
             </div>
             <p className="text-xs opacity-70">Negativo (sobre claro)</p>
           </div>
@@ -76,7 +76,7 @@ export function LogoPage() {
 
       <Section title="Continuidad con la landing">
         <p>
-          La landing oficial de Deptartify y Deptartify DNA comparten este logo sin cambios. No
+          La landing oficial de Departify y Departify DNA comparten este logo sin cambios. No
           existen variantes separadas por canal. Si necesitas una variante que no está aquí, no
           la crees localmente: solicita al equipo de marca.
         </p>

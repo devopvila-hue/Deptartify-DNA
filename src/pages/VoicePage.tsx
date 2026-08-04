@@ -9,10 +9,10 @@ export function VoicePage() {
       <PageHeader
         eyebrow="Voice"
         title="Voz y tono"
-        lead="Deptartify habla como un profesional que sabe lo que hace, pero no presume. Esa es toda la personalidad que necesitamos."
+        lead="Departify habla como un profesional que sabe lo que hace, pero no presume. Esa es toda la personalidad que necesitamos."
       />
 
-      <Section title="Deptartify habla como">
+      <Section title="Departify habla como">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
           {[
             { t: 'Claro', d: 'Dice lo que hay que decir. Sin rodeos.' },
@@ -30,7 +30,7 @@ export function VoicePage() {
         </div>
       </Section>
 
-      <Section title="Deptartify no habla como">
+      <Section title="Departify no habla como">
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-2">
           {[
             { t: 'Robot', d: 'Cero "Lo siento, no puedo ayudar con eso".' },
@@ -51,7 +51,7 @@ export function VoicePage() {
       <Section title="Lo que el producto vende">
         <Callout tone="rule" title="Resultado, no tecnología">
           <p>
-            Deptartify vende departamentos operativos, decisiones y resultados. No vende
+            Departify vende departamentos operativos, decisiones y resultados. No vende
             tecnología abstracta. Los términos técnicos aparecen en documentación
             técnica explícita y nunca en marketing, onboarding, soporte ni ventas.
           </p>

@@ -8,7 +8,7 @@ export function WritingPage() {
       <PageHeader
         eyebrow="Voice · Writing guide"
         title="Writing guide"
-        lead="Cómo se escribe Deptartify. Reglas mínimas para que cada texto suene como la misma persona."
+        lead="Cómo se escribe Departify. Reglas mínimas para que cada texto suene como la misma persona."
       />
 
       <Section title="Frases cortas">
@@ -63,14 +63,14 @@ export function WritingPage() {
       <Section title="Onboarding">
         <p>
           El primer mensaje debe decirle al usuario qué acaba de pasar y qué puede hacer
-          ahora. No le explique qué es Deptartify — eso ya lo vio. Enséñele a usar lo que
+          ahora. No le explique qué es Departify — eso ya lo vio. Enséñele a usar lo que
           tiene delante.
         </p>
       </Section>
 
       <Section title="Soporte">
         <p>
-          Si el usuario contacta a soporte, la respuesta debe sonar como el mismo Deptartify
+          Si el usuario contacta a soporte, la respuesta debe sonar como el mismo Departify
           que ya conoce: claro, calmado, útil. Sin condescendencia. Sin promesa vacía.
         </p>
       </Section>

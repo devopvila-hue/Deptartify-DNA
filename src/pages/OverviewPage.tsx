@@ -14,13 +14,13 @@ export function OverviewPage() {
         />
         <div className="relative mx-auto max-w-[820px]">
           <Logo size={56} withWordmark={false} />
-          <p className="eyebrow mt-10">Deptartify DNA · Identity system</p>
+          <p className="eyebrow mt-10">Departify DNA · Identity system</p>
           <h1 className="display-1 mt-4">
             Una marca. Un sistema visual. Una experiencia continua.
           </h1>
           <p className="lead mt-6">
-            Deptartify DNA es el manual oficial de marca, diseño, voz, producto y arquitectura
-            de Deptartify. Una sola fuente de verdad para construir cualquier superficie con la
+            Departify DNA es el manual oficial de marca, diseño, voz, producto y arquitectura
+            de Departify. Una sola fuente de verdad para construir cualquier superficie con la
             misma identidad.
           </p>
           <div className="mt-10 flex flex-col sm:flex-row gap-3">
@@ -34,17 +34,17 @@ export function OverviewPage() {
       <section className="mt-24">
         <p className="eyebrow">Qué es</p>
         <h2 className="display-2 mt-4 max-w-3xl">
-          Una guía para construir Deptartify en cualquier pantalla.
+          Una guía para construir Departify en cualquier pantalla.
         </h2>
         <p className="lead mt-6 max-w-2xl">
-          Deptartify es una plataforma operativa para empresas. Deptartify DNA existe para que
+          Departify es una plataforma operativa para empresas. Departify DNA existe para que
           cada departamento, cada pantalla, cada mensaje hablado o escrito se sienta parte del
           mismo ecosistema.
         </p>
         <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4">
           {[
             { t: 'Marca', d: 'Logo, color, tipografía, voz. La identidad visual cerrada que conecta toda la experiencia.' },
-            { t: 'Producto', d: 'Cómo se ve y cómo se comporta Deptartify. Departamentos, agentes y la sala ejecutiva.' },
+            { t: 'Producto', d: 'Cómo se ve y cómo se comporta Departify. Departamentos, agentes y la sala ejecutiva.' },
             { t: 'Arquitectura', d: 'Cómo está construido. Capas, responsabilidades y aislamiento entre organizaciones.' },
           ].map((b) => (
             <div key={b.t} className="surface px-6 py-5">
@@ -86,7 +86,7 @@ export function OverviewPage() {
             { to: '/brand/logo', t: 'Logo', d: 'Variantes, zona de seguridad, usos incorrectos.' },
             { to: '/brand/colors', t: 'Colores', d: 'Una paleta cerrada. Negro, acento, neutros.' },
             { to: '/design-system/buttons', t: 'Botones', d: 'Estados, jerarquía, foco visible.' },
-            { to: '/voice', t: 'Voz', d: 'Cómo habla Deptartify (y cómo no).' },
+            { to: '/voice', t: 'Voz', d: 'Cómo habla Departify (y cómo no).' },
             { to: '/architecture', t: 'Arquitectura', d: 'Capas, agentes, orquestación.' },
             { to: '/press-kit', t: 'Press kit', d: 'Logos descargables y boilerplate.' },
           ].map((c) => (
@@ -137,7 +137,7 @@ export function OverviewPage() {
         <p className="eyebrow">Principio fundamental</p>
         <p className="display-2 mt-6 max-w-2xl mx-auto">
           Cada decisión responde a una sola pregunta: ¿un usuario reconocería que esto es
-          Deptartify?
+          Departify?
         </p>
       </section>
     </>

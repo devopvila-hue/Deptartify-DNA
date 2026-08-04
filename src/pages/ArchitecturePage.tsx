@@ -14,7 +14,7 @@ export function ArchitecturePage() {
       <Section title="Capas">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
           {[
-            { t: 'Landing', d: 'Web pública. Presenta Deptartify, captura leads, conecta con la app. Estado: estático + Netlify.' },
+            { t: 'Landing', d: 'Web pública. Presenta Departify, captura leads, conecta con la app. Estado: estático + Netlify.' },
             { t: 'App', d: 'Frontend autenticado. Conversaciones, dashboards, configuración, departamentos. Estado: por usuario autenticado.' },
             { t: 'Middleware', d: 'API intermedia. Autenticación, orquestación, sanitización de errores. Estado: por organización.' },
             { t: 'Supabase', d: 'Postgres + Auth + RLS. Fuente de verdad de los datos. Estado: por organización (multi-tenant).' },

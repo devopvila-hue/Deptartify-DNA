@@ -4,7 +4,7 @@ import { PageHeader, Section } from '../components/Prose';
 const ENTRIES = [
   {
     d: '2026-08-02',
-    t: 'Deptartify DNA v0.1 — manual oficial',
+    t: 'Departify DNA v0.1 — manual oficial',
     s: 'Identidad visual cerrada, sistema de marca, design system, voz, producto y arquitectura. Despliegue en Netlify.',
   },
   {

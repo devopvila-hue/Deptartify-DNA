@@ -8,12 +8,12 @@ export function CompanyPage() {
       <PageHeader
         eyebrow="Company"
         title="Compañía"
-        lead="Deptartify opera una empresa de software con foco en producto y cero distracciones. Esta página es nuestra carta de presentación institucional."
+        lead="Departify opera una empresa de software con foco en producto y cero distracciones. Esta página es nuestra carta de presentación institucional."
       />
 
       <Section title="Quiénes somos">
         <p>
-          Deptartify es una empresa de producto. Construimos software operativo para
+          Departify es una empresa de producto. Construimos software operativo para
           empresas que necesitan delegar trabajo entre departamentos sin escribir
           documentos.
         </p>

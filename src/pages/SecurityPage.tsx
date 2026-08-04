@@ -8,7 +8,7 @@ export function SecurityPage() {
       <PageHeader
         eyebrow="Product · Security"
         title="Seguridad"
-        lead="Cómo protege Deptartify a cada organización, sus datos y sus sesiones."
+        lead="Cómo protege Departify a cada organización, sus datos y sus sesiones."
       />
 
       <Section title="Autenticación">

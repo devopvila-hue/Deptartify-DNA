@@ -10,7 +10,7 @@ export function Logo({ size = 40, withWordmark = true, className = '' }: LogoPro
     <span className={`inline-flex items-center gap-3 ${className}`}>
       <img
         src="/logo.svg"
-        alt="Deptartify logo"
+        alt="Departify logo"
         width={markSize}
         height={markSize}
         className="block"
@@ -20,7 +20,7 @@ export function Logo({ size = 40, withWordmark = true, className = '' }: LogoPro
           className="font-semibold tracking-tight"
           style={{ fontSize: Math.max(14, Math.round(markSize * 0.55)) }}
         >
-          Deptartify
+          Departify
         </span>
       )}
     </span>

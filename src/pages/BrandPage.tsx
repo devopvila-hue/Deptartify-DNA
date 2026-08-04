@@ -10,7 +10,7 @@ export function BrandPage() {
       <PageHeader
         eyebrow="Brand"
         title="Sistema de marca"
-        lead="Deptartify tiene una sola identidad visual. Esta sección la documenta cerrada. No se interpreta, no se moderniza, no se sustituye."
+        lead="Departify tiene una sola identidad visual. Esta sección la documenta cerrada. No se interpreta, no se moderniza, no se sustituye."
       />
 
       <Section title="Principios">

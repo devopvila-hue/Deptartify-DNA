@@ -8,12 +8,12 @@ export function ProductPage() {
       <PageHeader
         eyebrow="Product"
         title="Producto"
-        lead="Deptartify es una plataforma operativa para empresas. La sala ejecutiva delega a departamentos, los departamentos entregan resultados, los resultados llegan al usuario."
+        lead="Departify es una plataforma operativa para empresas. La sala ejecutiva delega a departamentos, los departamentos entregan resultados, los resultados llegan al usuario."
       />
 
       <Section title="Qué hace">
         <p>
-          Deptartify opera una empresa. El usuario habla con un Director Ejecutivo. El
+          Departify opera una empresa. El usuario habla con un Director Ejecutivo. El
           Director descompone cada intención en un plan. Cada paso del plan se delega a un
           departamento. Los departamentos ejecutan, devuelven resultados, y consolidan.
         </p>
@@ -44,7 +44,7 @@ export function ProductPage() {
       <Section title="Qué no hace">
         <Callout tone="warn" title="Fuera de scope">
           <p>
-            Deptartify no sustituye al equipo humano. No decide sin supervisión sobre
+            Departify no sustituye al equipo humano. No decide sin supervisión sobre
             contrataciones, despidos, o movimientos legales. No opera vehículos ni
             dispensa fondos. No envía correos sin que el usuario lo apruebe.
           </p>

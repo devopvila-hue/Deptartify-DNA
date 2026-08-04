@@ -70,7 +70,7 @@ export function ColorsPage() {
       </Section>
 
       <Section title="Prohibido">
-        <Callout tone="warn" title="Lo que no entra en Deptartify">
+        <Callout tone="warn" title="Lo que no entra en Departify">
           <p>
             Azul corporativo, naranja, rojo, verde alternativo, púrpura, turquesa, amarillo,
             gradientes de color, arcoíris o cualquier otro color de acento. No se modifica

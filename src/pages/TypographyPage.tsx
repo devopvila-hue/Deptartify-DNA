@@ -44,28 +44,28 @@ export function TypographyPage() {
         <div className="space-y-5 mt-2">
           <div>
             <p className="eyebrow mb-2">Display 1 · clamp(2.75rem, 6vw, 5rem)</p>
-            <p className="text-[clamp(2.75rem,6vw,5rem)] leading-[1.02] tracking-[-0.03em] font-bold">Deptartify DNA</p>
+            <p className="text-[clamp(2.75rem,6vw,5rem)] leading-[1.02] tracking-[-0.03em] font-bold">Departify DNA</p>
           </div>
           <div>
             <p className="eyebrow mb-2">Display 2 · clamp(2rem, 4vw, 3rem)</p>
-            <p className="text-[clamp(2rem,4vw,3rem)] leading-[1.05] tracking-[-0.025em] font-bold">Deptartify DNA</p>
+            <p className="text-[clamp(2rem,4vw,3rem)] leading-[1.05] tracking-[-0.025em] font-bold">Departify DNA</p>
           </div>
           <div>
             <p className="eyebrow mb-2">H1 · clamp(1.75rem, 3vw, 2.25rem)</p>
-            <p className="text-[clamp(1.75rem,3vw,2.25rem)] leading-[1.15] tracking-[-0.02em] font-semibold">Deptartify DNA</p>
+            <p className="text-[clamp(1.75rem,3vw,2.25rem)] leading-[1.15] tracking-[-0.02em] font-semibold">Departify DNA</p>
           </div>
           <div>
             <p className="eyebrow mb-2">H2 · 1.5rem</p>
-            <p className="text-2xl font-semibold tracking-[-0.015em]">Deptartify DNA</p>
+            <p className="text-2xl font-semibold tracking-[-0.015em]">Departify DNA</p>
           </div>
           <div>
             <p className="eyebrow mb-2">H3 · 1.125rem</p>
-            <p className="text-lg font-semibold tracking-[-0.01em]">Deptartify DNA</p>
+            <p className="text-lg font-semibold tracking-[-0.01em]">Departify DNA</p>
           </div>
           <div>
             <p className="eyebrow mb-2">Cuerpo · 1rem · 1.55 line-height</p>
             <p className="text-base leading-[1.55] text-fg-3">
-              Deptartify es una plataforma operativa para empresas. El texto se lee con
+              Departify es una plataforma operativa para empresas. El texto se lee con
               suficiente aire, suficiente jerarquía, suficiente calma.
             </p>
           </div>
@@ -82,7 +82,7 @@ export function TypographyPage() {
 
       <Section title="Prohibido">
         <Callout tone="warn" title="No entran">
-          <p>Poppins, Montserrat, Roboto, Lato, Open Sans ni ninguna otra familia "bonita". Si ves una, no es Deptartify.</p>
+          <p>Poppins, Montserrat, Roboto, Lato, Open Sans ni ninguna otra familia "bonita". Si ves una, no es Departify.</p>
         </Callout>
       </Section>
     </>

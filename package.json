@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Deptartify DNA — official identity system, design system, voice, product & architecture manual",
+  "description": "Departify DNA — official identity system, design system, voice, product & architecture manual",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
